@@ -1,3 +1,41 @@
+
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "hero",
+      "description": "A happy dog with its owner at a modern veterinary clinic",
+      "imageUrl": "https://picsum.photos/seed/petlinkhero/1200/800",
+      "imageHint": "happy dog"
+    },
+    {
+      "id": "pet-1",
+      "description": "A portrait of a golden retriever",
+      "imageUrl": "https://picsum.photos/seed/pet1/100/100",
+      "imageHint": "golden retriever"
+    },
+    {
+      "id": "pet-2",
+      "description": "A fluffy ginger cat",
+      "imageUrl": "https://picsum.photos/seed/pet2/100/100",
+      "imageHint": "ginger cat"
+    },
+    {
+      "id": "pet-3",
+      "description": "A small parrot",
+      "imageUrl": "https://picsum.photos/seed/pet3/100/100",
+      "imageHint": "parrot"
+    },
+    {
+      "id": "vet-1",
+      "description": "A friendly female veterinarian",
+      "imageUrl": "https://picsum.photos/seed/vet1/100/100",
+      "imageHint": "female veterinarian"
+    },
+    {
+      "id": "vet-2",
+      "description": "A smiling male veterinarian",
+      "imageUrl": "https://picsum.photos/seed/vet2/100/100",
+      "imageHint": "male veterinarian"
+    }
+  ]
 }
